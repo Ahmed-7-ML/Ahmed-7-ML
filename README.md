@@ -3,10 +3,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=header"/>
 </p>
 
-<p align="center">
-  <img src="ahmed_akram_amer_logo_desktop.svg" width="700"/>
-</p>
-
 <h1 align="center">Ahmed Akram Amer</h1>
 <h3 align="center">AI & Data Science Engineer • ML Systems • LLM Architect</h3>
 
